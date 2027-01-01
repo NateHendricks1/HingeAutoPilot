@@ -99,7 +99,7 @@ uv sync
 uv run python -m hingeautopilot.doctor
 ```
 
-The doctor command is added in a later commit. After the device helper exists, it checks ADB, the emulator, the uiautomator2 agent, Hinge, and the foreground app.
+Doctor checks ADB, the emulator, the uiautomator2 agent, Hinge, and the foreground app. Fix the first `FAIL` line, then run it again.
 
 ## Fallback: a cheap physical Android phone over USB
 
