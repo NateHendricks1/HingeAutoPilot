@@ -9,10 +9,7 @@ wheels/
 .python-version.bak
 
 # Tool caches
-.pytest_cache/
 .ruff_cache/
-.coverage
-htmlcov/
 
 # Local secrets and personal taste notes (never commit these)
 .env
