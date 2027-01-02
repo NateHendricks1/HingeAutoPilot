@@ -136,8 +136,7 @@ def connect(serial: str | None = None) -> Any:
     The first connection may take a few seconds: uiautomator2 pushes a helper
     app to the emulator and starts it. Later calls reuse that helper.
     """
-    # Imported here so unit tests can import this module without needing a
-    # device, and so a missing optional extra would fail at connect time.
+    # Imported here so importing this module does not require a live device.
     import uiautomator2 as u2
 
     devices = list_adb_devices()

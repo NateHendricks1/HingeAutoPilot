@@ -28,7 +28,7 @@ class Check:
 
 
 def format_report(checks: list[Check]) -> str:
-    """Turn check results into a readable block. Pure function: easy to test."""
+    """Turn check results into a readable block."""
     labels = {"ok": "OK", "fail": "FAIL", "skip": "SKIP", "info": "INFO"}
     lines = ["HingeAutoPilot doctor", ""]
     for check in checks:
@@ -58,7 +58,7 @@ def collect_checks(
         [Any], tuple[str | None, str | None]
     ] = device_mod.foreground_app,
 ) -> list[Check]:
-    """Run the live checks. Tests pass fakes so this works with no emulator."""
+    """Run the live checks. Optional callables let a caller substitute helpers."""
     checks: list[Check] = []
 
     adb_path = find_adb()
